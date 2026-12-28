@@ -7,16 +7,16 @@
   <meta name="theme-color" content="#172033">
   <meta name="format-detection" content="telephone=no">
   <title>LinkPlanet — Aluguel de Starlink Mini em Parnaíba</title>
-  <meta name="description" content="Aluguel de Starlink Mini em Parnaíba, Piauí. Diária R$ 149, fim de semana R$ 349 e semanal R$ 799. Pagamento só via Pix, caução reembolsável e instalação até 250 km com gasolina inclusa.">
+  <meta name="description" content="Aluguel de Starlink Mini em Parnaíba, Piauí. Diária R$ 149, fim de semana R$ 349 e semanal R$ 799. Pix, caução reembolsável e instalação grátis em Parnaíba e Luís Correia. Fora dessas cidades, até 250 km, o deslocamento é R$ 500.">
   <link rel="canonical" href="https://charliebk.github.io/LinkPlanet/">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="LinkPlanet">
   <meta property="og:title" content="LinkPlanet — Aluguel de Starlink Mini em Parnaíba">
-  <meta property="og:description" content="Internet via satélite para viagem, evento, casa de praia, fazenda ou expedição. Pix, caução reembolsável e instalação até 250 km.">
+  <meta property="og:description" content="Internet via satélite para viagem, evento, casa de praia, fazenda ou expedição. Pix, caução reembolsável e instalação grátis em Parnaíba e Luís Correia.">
   <meta property="og:url" content="https://charliebk.github.io/LinkPlanet/">
   <meta property="og:image" content="https://charliebk.github.io/LinkPlanet/assets/linkplanet-stock.jpg">
-  <meta property="og:image:alt" content="Dez kits Starlink Mini em estantes numeradas, com cabos e fontes, ao lado da mesa do escritório da LinkPlanet em Parnaíba.">
+  <meta property="og:image:alt" content="10 kits Starlink Mini para alugar, numerados, com cabos e fontes, ao lado da mesa do escritório da LinkPlanet em Parnaíba.">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230f6e56'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23fffdf9' stroke-width='2'/%3E%3Ccircle cx='16' cy='16' r='2.2' fill='%23fffdf9'/%3E%3C/svg%3E">
   <link rel="preload" as="image" href="assets/linkplanet-stock.jpg">
@@ -25,7 +25,7 @@
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "name": "LinkPlanet",
-    "description": "Aluguel diário de Starlink Mini em Parnaíba, Piauí, com instalação em um raio de 250 km.",
+    "description": "Aluguel diário de Starlink Mini em Parnaíba, Piauí. Instalação grátis em Parnaíba e Luís Correia; nas demais cidades, até 250 km, o deslocamento é R$ 500.",
     "url": "https://charliebk.github.io/LinkPlanet/",
     "image": "https://charliebk.github.io/LinkPlanet/assets/linkplanet-stock.jpg",
     "telephone": "+55-86-99818-5428",
@@ -384,16 +384,37 @@
       cursor: pointer;
     }
     .stepper button:disabled { opacity: 0.4; cursor: not-allowed; }
-    .check {
+    .delivery {
+      border: 0;
+      margin: 14px 0 0;
+      padding: 0;
       display: grid;
-      grid-template-columns: 24px 1fr;
+      gap: 8px;
+    }
+    .delivery legend {
+      font-weight: 700;
+      padding: 0;
+      margin-bottom: 2px;
+    }
+    .choice {
+      display: grid;
+      grid-template-columns: 22px 1fr;
       gap: 10px;
       align-items: flex-start;
-      margin-top: 14px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 10px 12px;
+      background: var(--paper);
+      cursor: pointer;
       font-weight: 400;
     }
-    .check input { width: 20px; height: 20px; margin-top: 3px; accent-color: var(--tide); }
-    .check strong { font-weight: 700; }
+    .choice:has(input:checked) {
+      border-color: var(--tide);
+      background: var(--tide-soft);
+    }
+    .choice input { width: 18px; height: 18px; margin-top: 3px; accent-color: var(--tide); }
+    .choice strong { display: block; font-weight: 700; }
+    .choice small { display: block; color: var(--muted); margin-top: 2px; }
     .lines { margin-top: 14px; display: grid; gap: 8px; }
     .line, .grand {
       display: flex;
@@ -524,7 +545,7 @@
         <span>LinkPlanet</span>
       </a>
       <nav aria-label="Seções">
-        <a href="#estoque">Estoque</a>
+        <a href="#estoque">Kits</a>
         <a href="#precos">Preços</a>
         <a href="#reserva">Reserva</a>
         <a href="#como-funciona">Passos</a>
@@ -542,14 +563,14 @@
           <h1>Aluguel de Starlink Mini em Parnaíba</h1>
         </div>
         <figure class="shot" id="estoque">
-          <img src="assets/linkplanet-stock.jpg" width="1280" height="720" alt="Estoque da LinkPlanet em Parnaíba: dez antenas Starlink Mini em estantes de metal numeradas, com cabos enrolados e fontes ao lado de cada kit, e uma mesa de escritório com computador, teclado e cadeira à direita.">
+          <img src="assets/linkplanet-stock.jpg" width="1280" height="720" alt="10 kits Starlink Mini para alugar em Parnaíba, numerados, com cabos enrolados e fontes ao lado de cada kit, e uma mesa de escritório com computador, teclado e cadeira à direita.">
           <figcaption>
-            <strong>Estoque pronto em Parnaíba.</strong>
-            Dez Starlink Mini na estante, com cabo e fonte em cada vaga. O kit que sai é conferido e testado antes da retirada. A mesa ao lado é onde a reserva é fechada.
+            <strong>10 kits Starlink Mini para alugar.</strong>
+            Cada equipamento sai com cabo e fonte, conferido e testado antes da retirada. A mesa ao lado é onde a reserva é fechada.
           </figcaption>
         </figure>
         <div class="hero-rest">
-          <p class="lede">Internet de alta velocidade num kit portátil, para viagem, evento, casa de praia, fazenda ou expedição. Você retira na cidade ou pede instalação em até 250 km, com a gasolina inclusa.</p>
+          <p class="lede">Internet de alta velocidade num kit portátil, para viagem, evento, casa de praia, fazenda ou expedição. A instalação é grátis em Parnaíba e Luís Correia. Nas outras cidades, até 250 km, o deslocamento sai a R$ 500.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#reserva">Ver datas e reservar</a>
             <a class="btn btn-wa" href="https://wa.me/5586998185428?text=Ol%C3%A1%2C%20LinkPlanet!%20Quero%20alugar%20um%20Starlink%20Mini%20em%20Parna%C3%ADba." target="_blank" rel="noopener noreferrer">
@@ -559,9 +580,9 @@
           </div>
           <p class="phone-line">WhatsApp <a href="https://wa.me/5586998185428">(86) 99818-5428</a> · pagamento somente via Pix</p>
           <ul class="facts">
-            <li><strong>10 kits</strong><span>na estante, testados</span></li>
+            <li><strong>10 equipamentos</strong><span>disponíveis para alugar</span></li>
             <li><strong>R$ 149</strong><span>a diária por kit</span></li>
-            <li><strong>250 km</strong><span>instalação com gasolina</span></li>
+            <li><strong>Grátis</strong><span>instalação em Parnaíba e Luís Correia</span></li>
           </ul>
         </div>
       </div>
@@ -602,8 +623,8 @@
           </article>
           <article class="banner road">
             <p class="eyebrow">Deslocamento</p>
-            <h3>Instalação até 250 km</h3>
-            <p>Gasolina inclusa, sem custo adicional nesse raio. Atendemos Parnaíba, Luís Correia, Barra Grande, Cajueiro da Praia, Delta do Parnaíba, Tutóia, Jericoacoara e outras cidades do Piauí, Ceará e Maranhão dentro de 250 km.</p>
+            <h3>Instalação grátis em duas cidades</h3>
+            <p>Em Parnaíba e Luís Correia a instalação não tem custo. Fora dessas duas cidades, em até 250 km, o deslocamento é R$ 250 para instalar e R$ 250 para desinstalar, R$ 500 no total. Atendemos Barra Grande, Cajueiro da Praia, o Delta do Parnaíba, Tutóia, Jericoacoara e outras cidades do Piauí, Ceará e Maranhão dentro do raio.</p>
           </article>
           <article class="banner deposit">
             <p class="eyebrow">Garantia</p>
@@ -618,7 +639,7 @@
     <section class="block" id="reserva">
       <div class="inner">
         <p class="eyebrow">Disponibilidade</p>
-        <h2>Dez kits. Escolha as datas.</h2>
+        <h2>10 kits Starlink Mini para alugar</h2>
         <p class="intro">O calendário mostra quantos Starlink Mini estão livres em cada dia, de 0 a 10. Toque na retirada e depois na devolução. A quantidade fica limitada ao dia mais apertado do período.</p>
         <div class="booking">
           <div class="card" id="calendario">
@@ -665,13 +686,30 @@
               </div>
               <small id="qty-max">Selecione as datas para ver o máximo.</small>
             </div>
-            <label class="check">
-              <input type="checkbox" id="install">
-              <span>
-                <strong>Instalação personalizada</strong>
-                <small>Até 250 km de Parnaíba, gasolina inclusa, sem custo adicional. Sem esta opção, a retirada é em Parnaíba.</small>
-              </span>
-            </label>
+            <fieldset class="delivery">
+              <legend>Entrega e instalação</legend>
+              <label class="choice">
+                <input type="radio" name="delivery" value="pickup" checked>
+                <span>
+                  <strong>Retirada em Parnaíba (grátis)</strong>
+                  <small>Você busca e devolve o kit na cidade.</small>
+                </span>
+              </label>
+              <label class="choice">
+                <input type="radio" name="delivery" value="local">
+                <span>
+                  <strong>Instalação em Parnaíba ou Luís Correia (grátis)</strong>
+                  <small>Sem custo de deslocamento nessas duas cidades.</small>
+                </span>
+              </label>
+              <label class="choice">
+                <input type="radio" name="delivery" value="outside">
+                <span>
+                  <strong>Instalação fora de Parnaíba e Luís Correia — até 250 km (+ R$ 500: R$ 250 instalação + R$ 250 desinstalação)</strong>
+                  <small>O valor é por reserva e entra no total do Pix. Não é caução.</small>
+                </span>
+              </label>
+            </fieldset>
             <div class="field">
               <label for="place">Cidade ou local de uso <small>opcional</small></label>
               <input id="place" type="text" maxlength="80" autocomplete="address-level2" placeholder="Ex.: Barra Grande ou fazenda">
@@ -682,10 +720,12 @@
             </div>
             <div class="lines" id="quote" data-status="empty">
               <div class="line"><span>Aluguel</span><strong id="sum-rent">—</strong></div>
+              <div class="line" id="line-travel-in" hidden><span>Deslocamento instalação</span><strong>R$ 250</strong></div>
+              <div class="line" id="line-travel-out" hidden><span>Deslocamento desinstalação</span><strong>R$ 250</strong></div>
               <div class="line"><span>Caução reembolsável</span><strong id="sum-deposit">—</strong></div>
               <div class="grand"><span>Total via Pix</span><strong id="sum-total">—</strong></div>
             </div>
-            <p class="fine">A caução (R$ 800 × kits) é devolvida após a devolução e a conferência. Pagamento exclusivo via Pix, só depois da confirmação no WhatsApp.</p>
+            <p class="fine">A caução (R$ 800 × kits) é devolvida após a devolução e a conferência. O deslocamento de R$ 500, quando houver, não volta. Pagamento exclusivo via Pix, só depois da confirmação no WhatsApp.</p>
             <a class="btn btn-wa" id="reserve" href="https://wa.me/5586998185428" aria-disabled="true" target="_blank" rel="noopener noreferrer">Reservar via WhatsApp</a>
             <a class="alt-link" id="reserve-alt" hidden target="_blank" rel="noopener noreferrer">Perguntar esta data no WhatsApp</a>
             <p class="vh" id="live-status" aria-live="polite"></p>
@@ -700,10 +740,10 @@
         <p class="eyebrow">Como funciona</p>
         <h2>Do WhatsApp à devolução</h2>
         <ol class="steps">
-          <li><span>01</span><h3>Escolha o período</h3><p>Datas, quantidade de kits e, se quiser, a instalação até 250 km.</p></li>
+          <li><span>01</span><h3>Escolha o período</h3><p>Datas, quantidade de kits e se a entrega é retirada ou instalação.</p></li>
           <li><span>02</span><h3>Chame no WhatsApp</h3><p>A mensagem já vai com o resumo. Confirmamos o kit antes de cobrar.</p></li>
-          <li><span>03</span><h3>Pague no Pix</h3><p>Aluguel mais caução de R$ 800 por equipamento. Sem cartão e sem boleto.</p></li>
-          <li><span>04</span><h3>Retire ou receba</h3><p>Retirada em Parnaíba ou instalação no local, com a gasolina inclusa no raio.</p></li>
+          <li><span>03</span><h3>Pague no Pix</h3><p>Aluguel, caução de R$ 800 por kit e, se a instalação for fora de Parnaíba e Luís Correia, R$ 500 de deslocamento.</p></li>
+          <li><span>04</span><h3>Retire ou receba</h3><p>Retirada em Parnaíba, instalação grátis em Parnaíba ou Luís Correia, ou instalação em até 250 km com deslocamento de R$ 500.</p></li>
           <li><span>05</span><h3>Devolva o kit</h3><p>Antena, fonte e cabo. Depois da conferência, a caução volta via Pix.</p></li>
         </ol>
       </div>
@@ -738,11 +778,11 @@
     <section class="block" id="cobertura">
       <div class="inner">
         <p class="eyebrow">Cobertura</p>
-        <h2>Até 250 km de Parnaíba, gasolina inclusa</h2>
-        <p class="intro">A instalação personalizada cobre o litoral e o interior nesse raio, nos três estados. Fora de 250 km, consulte no WhatsApp antes de fechar. O endereço de retirada em Parnaíba é enviado na confirmação.</p>
+        <h2>Instalação em um raio de 250 km</h2>
+        <p class="intro">Em Parnaíba e Luís Correia a instalação é grátis. Nas demais cidades do raio, o deslocamento custa R$ 250 na instalação e R$ 250 na desinstalação. Fora de 250 km, consulte no WhatsApp antes de fechar. O endereço de retirada em Parnaíba é enviado na confirmação.</p>
         <ul class="chips">
-          <li>Parnaíba (PI)</li>
-          <li>Luís Correia (PI)</li>
+          <li>Parnaíba (PI) · instalação grátis</li>
+          <li>Luís Correia (PI) · instalação grátis</li>
           <li>Barra Grande (PI)</li>
           <li>Cajueiro da Praia (PI)</li>
           <li>Delta do Parnaíba</li>
@@ -760,7 +800,7 @@
         <div class="faq">
           <details open>
             <summary>O pagamento é só via Pix?</summary>
-            <p>Sim. Aluguel e caução são exclusivos via Pix. Não aceitamos cartão, boleto nem dinheiro. Nenhum valor é cobrado nesta página: a chave Pix chega no WhatsApp depois que confirmamos a reserva.</p>
+            <p>Sim. Aluguel, caução e o deslocamento, quando houver, são exclusivos via Pix. Não aceitamos cartão, boleto nem dinheiro. Nenhum valor é cobrado nesta página: a chave Pix chega no WhatsApp depois que confirmamos a reserva.</p>
           </details>
           <details>
             <summary>Como funciona a caução de R$ 800?</summary>
@@ -772,7 +812,7 @@
           </details>
           <details>
             <summary>Até onde vai a instalação?</summary>
-            <p>Até 250 km de Parnaíba, com a gasolina inclusa e sem custo adicional nesse raio. Entram Parnaíba, Luís Correia, Barra Grande, Cajueiro da Praia, o Delta do Parnaíba, Tutóia, Jericoacoara e outras cidades do Piauí, do Ceará e do Maranhão dentro do limite. O deslocamento é confirmado no WhatsApp.</p>
+            <p>A instalação é grátis em Parnaíba e em Luís Correia. Fora dessas duas cidades, atendemos até 250 km: Barra Grande, Cajueiro da Praia, o Delta do Parnaíba, Tutóia, Jericoacoara e outras cidades do Piauí, do Ceará e do Maranhão dentro do limite. Nesse caso o deslocamento é R$ 250 para instalar e R$ 250 para desinstalar, R$ 500 no total, cobrado no Pix junto com o aluguel e a caução. A cidade é confirmada no WhatsApp.</p>
           </details>
           <details>
             <summary>Precisa de energia?</summary>
@@ -799,11 +839,11 @@
       </div>
       <div>
         <strong>Pagamento</strong>
-        <p class="muted">Exclusivo via Pix. Caução de R$ 800 por kit, reembolsável.</p>
+        <p class="muted">Exclusivo via Pix. Caução de R$ 800 por kit, reembolsável. Instalação grátis em Parnaíba e Luís Correia.</p>
       </div>
     </div>
     <div class="inner">
-      <p class="legal">Nenhum valor é cobrado neste site. A reserva é confirmada no WhatsApp e o pagamento, aluguel mais caução, é feito só via Pix. © 2026 LinkPlanet.</p>
+      <p class="legal">Nenhum valor é cobrado neste site. A reserva é confirmada no WhatsApp e o pagamento — aluguel, caução e o deslocamento de R$ 500 quando a instalação for fora de Parnaíba e Luís Correia — é feito só via Pix. © 2026 LinkPlanet.</p>
     </div>
   </footer>
 
@@ -821,6 +861,8 @@
   var WEEKEND = 349;
   var WEEKLY = 799;
   var DEPOSIT = 800;
+  var TRAVEL_IN = 250;
+  var TRAVEL_OUT = 250;
   var WA = "https://wa.me/5586998185428";
   var MONTHS = ["janeiro", "fevereiro", "março", "abril", "maio", "junho", "julho", "agosto", "setembro", "outubro", "novembro", "dezembro"];
   var WEEK = ["domingo", "segunda", "terça", "quarta", "quinta", "sexta", "sábado"];
@@ -1024,7 +1066,7 @@
     end: null,
     picking: false,
     qty: 1,
-    install: false
+    delivery: "pickup"
   };
 
   var grid = document.getElementById("cal-grid");
@@ -1045,7 +1087,9 @@
   var qtyMinus = document.getElementById("qty-minus");
   var qtyPlus = document.getElementById("qty-plus");
   var qtyMax = document.getElementById("qty-max");
-  var installInput = document.getElementById("install");
+  var deliveryInputs = document.querySelectorAll('input[name="delivery"]');
+  var travelInLine = document.getElementById("line-travel-in");
+  var travelOutLine = document.getElementById("line-travel-out");
   var placeInput = document.getElementById("place");
   var guestInput = document.getElementById("guest");
   var reserve = document.getElementById("reserve");
@@ -1142,12 +1186,31 @@
     if (n === 7) return "semanal";
     return "";
   }
+  function travelFee() {
+    return state.delivery === "outside" ? TRAVEL_IN + TRAVEL_OUT : 0;
+  }
+  function deliveryLabel() {
+    if (state.delivery === "local") return "Instalação em Parnaíba ou Luís Correia (grátis)";
+    if (state.delivery === "outside") return "Instalação fora de Parnaíba e Luís Correia — até 250 km";
+    return "Retirada em Parnaíba (grátis)";
+  }
+  function syncDelivery() {
+    for (var i = 0; i < deliveryInputs.length; i++) {
+      deliveryInputs[i].checked = deliveryInputs[i].value === state.delivery;
+    }
+    var outside = state.delivery === "outside";
+    travelInLine.hidden = !outside;
+    travelOutLine.hidden = !outside;
+  }
   function messageFor(mode) {
     var lines = ["Olá, LinkPlanet! Quero reservar Starlink Mini."];
+    var rent = 0;
+    var deposit = 0;
+    var qty = 0;
     if (state.start && state.end) {
       var q = quote(state.start, state.end);
       var min = minUnits(state.start, state.end);
-      var qty = min > 0 ? state.qty : 0;
+      qty = min > 0 ? state.qty : 0;
       lines.push("");
       lines.push("Retirada: " + formatBR(state.start));
       lines.push("Devolução: " + formatBR(state.end));
@@ -1156,19 +1219,22 @@
         lines.push("Tarifa: " + q.rate);
         lines.push("Detalhe: " + q.detail);
         if (qty > 0) {
-          var rent = q.total * qty;
-          var deposit = DEPOSIT * qty;
+          rent = q.total * qty;
+          deposit = DEPOSIT * qty;
           lines.push("Kits: " + qty);
           lines.push("Aluguel: " + formatBRL(rent));
           lines.push("Caução reembolsável: " + formatBRL(deposit) + " (R$ 800 × " + qty + ")");
-          lines.push("Total via Pix: " + formatBRL(rent + deposit));
         }
       }
       if (min < 1) lines.push("Calendário: esgotado em pelo menos um dia. Tem outra data?");
     }
-    lines.push(state.install
-      ? "Entrega: instalação personalizada até 250 km, gasolina inclusa"
-      : "Entrega: retirada em Parnaíba, sem instalação");
+    lines.push("Entrega: " + deliveryLabel());
+    if (state.delivery === "outside") {
+      lines.push("Deslocamento instalação: " + formatBRL(TRAVEL_IN));
+      lines.push("Deslocamento desinstalação: " + formatBRL(TRAVEL_OUT));
+      lines.push("Deslocamento total: " + formatBRL(TRAVEL_IN + TRAVEL_OUT));
+    }
+    if (qty > 0) lines.push("Total via Pix: " + formatBRL(rent + deposit + travelFee()));
     var place = clean(placeInput.value);
     var guest = clean(guestInput.value);
     if (place) lines.push("Local: " + place);
@@ -1242,7 +1308,7 @@
     qDiaria.setAttribute("aria-pressed", pressed === "diaria" ? "true" : "false");
     qFds.setAttribute("aria-pressed", pressed === "fds" ? "true" : "false");
     qSemanal.setAttribute("aria-pressed", pressed === "semanal" ? "true" : "false");
-    installInput.checked = state.install;
+    syncDelivery();
 
     if (!state.start || !state.end) {
       hint.textContent = "Escolha o dia da retirada e depois o da devolução.";
@@ -1363,23 +1429,27 @@
 
     var rent = q.total * state.qty;
     var deposit = DEPOSIT * state.qty;
+    var travel = travelFee();
+    var pix = rent + deposit + travel;
     rentEl.textContent = formatBRL(rent);
     depositEl.textContent = formatBRL(deposit);
-    totalEl.textContent = formatBRL(rent + deposit);
+    totalEl.textContent = formatBRL(pix);
     reserve.removeAttribute("aria-disabled");
     reserve.href = waLink(messageFor("book"));
     reserve.textContent = "Reservar via WhatsApp";
     reserveAlt.hidden = true;
     quoteEl.dataset.status = "ok";
-    quoteEl.dataset.total = String(rent + deposit);
+    quoteEl.dataset.total = String(pix);
     quoteEl.dataset.rent = String(rent);
     quoteEl.dataset.deposit = String(deposit);
+    quoteEl.dataset.travel = String(travel);
+    quoteEl.dataset.delivery = state.delivery;
     quoteEl.dataset.rate = q.rate;
     quoteEl.dataset.days = String(q.days);
     quoteEl.dataset.min = String(min);
     quoteEl.dataset.qty = String(state.qty);
     quoteEl.dataset.detail = q.detail;
-    live.textContent = daysLabel + ", tarifa " + q.rate + ", " + state.qty + (state.qty === 1 ? " kit" : " kits") + ", total " + formatBRL(rent + deposit) + " via Pix.";
+    live.textContent = daysLabel + ", tarifa " + q.rate + ", " + state.qty + (state.qty === 1 ? " kit" : " kits") + ", total " + formatBRL(pix) + " via Pix.";
   }
 
   function render() {
@@ -1439,10 +1509,13 @@
     state.qty = Math.min(min, Math.max(1, n));
     render();
   });
-  installInput.addEventListener("change", function () {
-    state.install = installInput.checked;
-    render();
-  });
+  for (var d = 0; d < deliveryInputs.length; d++) {
+    deliveryInputs[d].addEventListener("change", function (event) {
+      if (!event.target.checked) return;
+      state.delivery = event.target.value;
+      render();
+    });
+  }
   placeInput.addEventListener("input", drawSummary);
   guestInput.addEventListener("input", drawSummary);
   reserve.addEventListener("click", function (event) {
@@ -1461,7 +1534,9 @@
     DAILY: DAILY,
     WEEKEND: WEEKEND,
     WEEKLY: WEEKLY,
-    DEPOSIT: DEPOSIT
+    DEPOSIT: DEPOSIT,
+    TRAVEL_IN: TRAVEL_IN,
+    TRAVEL_OUT: TRAVEL_OUT
   };
 
   render();
